@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Meu Site Dinâmico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">MeuSite</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+        <div class="menu-toggle">☰</div>
+    </nav>
+
+    <main>
+        <section class="contact-header">
+            <h1>Fale Conosco</h1>
+            <p>Envie sua mensagem para a administração</p>
+        </section>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-block">
+                    <span>📧</span> contato@meusite.com
+                </div>
+                <div class="info-block">
+                    <span>📞</span> (11) 99999-9999
+                </div>
+                <div class="info-block">
+                    <span>📍</span> São Paulo, SP - Brasil
+                </div>
+            </div>
+
+            <form id="adminContactForm" class="contact-form">
+                <div class="form-group">
+                    <label>Nome completo</label>
+                    <input type="text" id="nome" required>
+                </div>
+                <div class="form-group">
+                    <label>E-mail</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Assunto</label>
+                    <input type="text" id="assunto" required>
+                </div>
+                <div class="form-group">
+                    <label>Mensagem</label>
+                    <textarea id="mensagem" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-dynamic">Enviar para administração →</button>
+                <div id="formFeedback" class="feedback"></div>
+            </form>
+        </div>
+
+        <!-- Área exclusiva para administração (mock) -->
+        <div class="admin-panel">
+            <h3>🔒 Painel de Administração (Simulação)</h3>
+            <p>As mensagens enviadas aparecerão aqui em tempo real:</p>
+            <div id="adminMessages" class="admin-messages">
+                <!-- mensagens enviadas serão inseridas aqui dinamicamente -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MeuSite Dinâmico. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
